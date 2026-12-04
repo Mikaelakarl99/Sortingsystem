@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Settings>
+    <Log>C:\knattesorterar\Loggar\log.txt</Log>
+
+    <Directory>
+        <Name>Dokument</Name>
+        <Input>C:\knattesorterar</Input>
+        <Output>C:\knattesorterar\Dokument</Output>
+        <Type>.txt</Type>
+        <Type>.md</Type>
+    </Directory>
+</Settings>
